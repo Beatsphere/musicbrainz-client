@@ -1,0 +1,45 @@
+{
+  "name": "@beatsphere/musicbrainz-client",
+  "version": "0.1.0",
+  "description": "MusicBrainz API client with Cover Art Archive, Wikidata, and iTunes fallback chain for music metadata enrichment",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "tsc",
+    "clean": "rm -rf build"
+  },
+  "keywords": [
+    "musicbrainz",
+    "cover-art",
+    "cover-art-archive",
+    "wikidata",
+    "itunes",
+    "music-metadata",
+    "album-art",
+    "artist-image",
+    "zod",
+    "typescript"
+  ],
+  "author": "BeatSphere <hello@beatsphere.live>",
+  "license": "MIT",
+  "homepage": "https://github.com/Beatsphere/musicbrainz-client#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Beatsphere/musicbrainz-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Beatsphere/musicbrainz-client/issues"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "build",
+    "src"
+  ]
+}
